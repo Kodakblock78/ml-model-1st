@@ -1,8 +1,4 @@
-# ===============================
-# Simple Linear Regression Example
-# ===============================
-
-# Step 1: Import libraries
+import math as m 
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
@@ -10,11 +6,10 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error, r2_score
 import matplotlib.pyplot as plt
 
-# Step 2: Create example dataset
-# (Hours studied vs Exam score)
+
 data = {
-    'Hours_Studied': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-    'Exam_Score': [35, 40, 50, 55, 65, 70, 75, 80, 85, 90]
+    'Hours_Studied': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    'Exam_Score': [35, 40, 50, 55, 65, 70, 75, 80, 85, 90,95,100]
 }
 df = pd.DataFrame(data)
 
@@ -29,7 +24,10 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_
 model = LinearRegression()
 model.fit(X_train, y_train)
 
+
 # Step 6: Make predictions
+
+sqrt_m = model.math(x,2 )
 y_pred = model.predict(X_test)
 
 # Step 7: Evaluate model performance
